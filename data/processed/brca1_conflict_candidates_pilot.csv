@@ -1,0 +1,21 @@
+uid,vcv_accession,variant,classification,review_status,scv_count,rcv_count,rcv_accessions
+4856562,VCV004856562.2,NM_007294.4(BRCA1):c.1116G>C (p.Trp372Cys),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV006707486;RCV007116655
+4828096,VCV004828096.2,NM_007294.4(BRCA1):c.1850C>G (p.Thr617Ser),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV006669018;RCV006888762
+4800829,VCV004800829.2,NM_007294.4(BRCA1):c.4403A>G (p.Asn1468Ser),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV006618533;RCV006707341
+4685876,VCV004685876.2,NM_007294.4(BRCA1):c.4484+13A>G,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV006449585;RCV006569948
+4625747,VCV004625747.2,NM_007294.4(BRCA1):c.2253G>A (p.Met751Ile),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV006380082;RCV006613819
+4624002,VCV004624002.2,NM_007294.4(BRCA1):c.681A>C (p.Glu227Asp),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV006379801;RCV006707331
+4533108,VCV004533108.2,NM_007294.4(BRCA1):c.4488A>G (p.Ser1496=),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV006261620;RCV006664396
+3992593,VCV003992593.2,NM_007294.4(BRCA1):c.2295G>C (p.Glu765Asp),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,1,RCV005527493
+3776698,VCV003776698.3,NM_007294.4(BRCA1):c.4501T>A (p.Cys1501Ser),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",3,3,RCV005255174;RCV006489481;RCV006660977
+3765082,VCV003765082.2,NM_007294.4(BRCA1):c.623C>T (p.Thr208Ile),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV005231675;RCV006624979
+3481904,VCV003481904.2,NM_007294.4(BRCA1):c.2711A>G (p.Glu904Gly),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV004952343;RCV006617311
+3481886,VCV003481886.12,NM_007294.4(BRCA1):c.4358-31A>G,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,4,RCV004952328;RCV005061652;RCV005621324;RCV005643671
+3256349,VCV003256349.3,NM_007294.4(BRCA1):c.4456A>G (p.Ser1486Gly),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV004597447;RCV004605089
+3226106,VCV003226106.2,NM_007294.4(BRCA1):c.1571C>G (p.Ala524Gly),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV004519341;RCV006451468
+3072100,VCV003072100.3,NM_007294.4(BRCA1):c.664A>T (p.Lys222Ter),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,3,RCV004018019;RCV004012130;RCV006635273
+3018361,VCV003018361.4,NM_007294.4(BRCA1):c.5075-15T>G,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV003877024;RCV004950755
+2915514,VCV002915514.4,NM_007294.4(BRCA1):c.2881A>G (p.Asn961Asp),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV003644857;RCV004787008
+2873365,VCV002873365.5,NM_007294.4(BRCA1):c.5152+5_5152+10dup,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV003644734;RCV004605005
+2862396,VCV002862396.6,NM_007294.4(BRCA1):c.4358-31_4358-27del,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",4,3,RCV003644672;RCV004573210;RCV004371875
+2845678,VCV002845678.4,NM_007294.4(BRCA1):c.3178G>A (p.Glu1060Lys),Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",2,2,RCV003644555;RCV006548712

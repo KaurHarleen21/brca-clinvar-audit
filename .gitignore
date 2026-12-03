@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local editor settings
+.vscode/
+
+# Downloaded ClinVar source data
+data/raw/

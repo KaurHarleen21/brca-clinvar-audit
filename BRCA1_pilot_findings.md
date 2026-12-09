@@ -1,4 +1,5 @@
 # BRCA1 ClinVar Pilot Findings
+Historical pilot only. The 20 VCVs were selected from conflict-enriched candidates, not by random sampling. The results describe this pilot and must not be used to estimate BRCA1 disagreement prevalence or combined with the expanded random-sample study.
 
 ## Research question
 

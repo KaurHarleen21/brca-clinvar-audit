@@ -8,7 +8,7 @@ Clinical variant interpretation is represented in ClinVar through individual sub
 
 A simple random sample of 400 VCV records was selected for each gene from historical ClinVar single-gene query frames using seed 42. The selected variants linked to 1,836 RCV records and 2,598 germline SCV submissions. A complete inventory contained 2,723 SCV assertions across four classification types. Original germline classification labels were retained and mapped to three analytical groups for within-RCV disagreement assessment. XML-to-table validation independently compared all 2,723 assertions and found no missing, extra or mismatched records.
 
-Among the 1,836 RCVs, 145 were discordant, 362 concordant, 2 concordant among classified submissions, and 1,327 not assessable. BRCA2 had higher VCV assessability than BRCA1 (39.25% vs 31.25%; difference 8.00 percentage points, 95% CI 1.38 to 14.52; Holm-adjusted Fisher p = 0.043405). The difference in the proportion of assessable VCVs with at least one discordant RCV was not statistically significant (46.50% vs 36.80%; difference 9.70 percentage points, 95% CI −1.89 to 20.82; Holm-adjusted p = 0.115147).
+Among the 1,836 RCVs, 145 were discordant, 362 were concordant, 2 were partially concordant, and 1,327 were not assessable. BRCA2 had higher VCV assessability than BRCA1 (39.25% vs 31.25%; difference 8.00 percentage points, 95% CI 1.38 to 14.52; Holm-adjusted Fisher p = 0.043405). The difference in the proportion of assessable VCVs with at least one discordant RCV was not statistically significant (46.50% vs 36.80%; difference 9.70 percentage points, 95% CI −1.89 to 20.82; Holm-adjusted p = 0.115147).
 
 An exploratory opportunity analysis found a higher mean within-VCV discordance fraction for BRCA2 (40.55%) than BRCA1 (27.43%); the difference in means was 13.13 percentage points (bootstrap 95% CI 3.20 to 23.11). The corresponding Mann–Whitney result was p = 0.024052 and Holm-adjusted p = 0.048104 within the two-test opportunity-analysis family. A primary binomial GEE included 507 concordant or discordant RCVs clustered within 282 VCVs. Gene and continuous criteria-provided-or-higher review-status fraction were not statistically significant in that model; log classified SCV count showed a positive association (OR 2.296, 95% CI 1.444–3.651, p = 0.000443).
 
@@ -94,7 +94,7 @@ The GEE retained only concordant and discordant RCVs. Not-assessable and partial
 | RCV outcome | BRCA1 | BRCA2 | Total |
 |---|---:|---:|---:|
 | Concordant | 174 | 188 | 362 |
-| Concordant among classified submissions | 2 | 0 | 2 |
+| Partially concordant | 2 | 0 | 2 |
 | Discordant | 61 | 84 | 145 |
 | Not assessable | 637 | 690 | 1,327 |
 | **Total** | **874** | **962** | **1,836** |

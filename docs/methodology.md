@@ -43,7 +43,7 @@ The complete ordered historical UID lists used as sampling frames were not archi
 
 ## 4. RCV retrieval and SCV extraction
 
-The selected VCV records yielded 1,836 unique RCV-to-VCV relationships: 874 BRCA1 and 962 BRCA2. The corresponding 1,836 RCV XML documents are included under `data/raw/rcv_records_sample/`.
+The selected VCV records yielded 1,836 unique RCV-to-VCV relationships: 874 BRCA1 and 962 BRCA2. The 1,836 RCV XML documents are distributed in the separate source-snapshot archive. They were used for SCV extraction and offline validation and are not tracked in the Git repository.
 
 The collector extracts the RCV accession and version, aggregate germline classification and aggregate review status, then enumerates individual SCV assertions.
 

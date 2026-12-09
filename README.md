@@ -17,7 +17,7 @@ The investigation is observational and exploratory. It examines agreement betwee
 - **Data source:** NCBI ClinVar
 - **Repository:** [KaurHarleen21/brca-clinvar-audit](https://github.com/KaurHarleen21/brca-clinvar-audit)
 - **Approach:** Computational biology and statistical genomics
-**AI/ML:** No predictive AI/ML model is used.
+
 
 ---
 
@@ -130,15 +130,17 @@ The manifest was checked against the archived JSON source files for selected UID
 
 ### Archived source snapshot
 
-The expanded-study source snapshot includes:
+The raw ClinVar files are not tracked in the Git repository. They are retained in a separate source archive:
 
-- `data/raw/brca1_pilot.json`
-- `data/raw/brca2_pilot.json`
-- `data/raw/rcv_records_sample/`
+`brca_clinvar_source_snapshot_20261208.zip`
 
-The JSON files preserve selected VCV UIDs, sampling metadata and ESummary records.
+The two JSON files contain the selected VCV UIDs, sampling metadata and ESummary records. The 1,836 XML files contain the linked RCV records used for SCV extraction and offline validation.
 
-The sampled RCV XML directory contains the 1,836 records used in the expanded analysis.
+SHA-256:
+
+`7eb5a1108720696b4f03a605fa9ccab1699bbd877b9f8ee25334580f87ca56b1`
+
+The archive is intended to accompany the expanded-study GitHub release.
 
 ### Sampling limitation
 
@@ -483,7 +485,7 @@ These checks establish consistency between the archived XML snapshot and the der
 
 The latest recorded full automated test run passed:
 
-**23/23 tests.**
+**31/31 tests.**
 
 Run the test suite using:
 
@@ -541,42 +543,24 @@ The existing processed tables and figures are retained so that the reported resu
 
 ## 13. Repository structure
 
-```text
-brca-clinvar-audit/
-│
-├── data/
-│   ├── raw/
-│   │   ├── brca1_pilot.json
-│   │   ├── brca2_pilot.json
-│   │   └── rcv_records_sample/
-│   │
-│   └── processed/
-│
-├── docs/
-│   ├── methodology.md
-│   ├── data_dictionary.md
-│   └── references.md
-│
-├── figures/
-│
-├── reports/
-│   ├── final_research_report.md
-│   ├── assertion_inventory_validation.txt
-│   └── xml_extraction_validation.txt
-│
-├── scripts/
-│
-├── tests/
-│
-├── CITATION.cff
-├── LICENSE
-├── README.md
-└── requirements.txt
-```
+The repository contains the following files and directories:
 
-The repository also retains selected material from an earlier BRCA1 conflict-enriched pilot.
+- `data/processed/`: processed datasets used in the analysis.
+- `docs/`: methodology, data dictionary and references.
+- `figures/`: generated figures in PNG and PDF formats.
+- `reports/`: research report and validation records.
+- `scripts/`: data collection, analysis, plotting and validation scripts.
+- `tests/`: automated tests.
+- `BRCA1_pilot_findings.md`: historical BRCA1 pilot.
+- `CITATION.cff`: software citation metadata.
+- `LICENSE`: MIT license for project code.
+- `README.md`: project overview and instructions.
+- `requirements.txt`: Python dependencies.
 
-Those files document the project's development history. They are not part of the expanded random-sample inferential dataset.
+Raw ClinVar source files are distributed separately in the source archive and are not tracked in Git.
+
+The repository also retains `BRCA1_pilot_findings.md`, which documents an earlier BRCA1 pilot based on conflict-enriched candidate selection.
+That pilot was not a random sample and is not part of the expanded study's prevalence estimates or inferential dataset.
 
 ---
 

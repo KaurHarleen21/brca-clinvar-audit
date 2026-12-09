@@ -1,0 +1,23 @@
+BRCA ClinVar Audit — XML Extraction Validation
+=======================================================
+
+XML VALIDATION
+XML files found: 1836
+XML files parsed: 1836
+XML parsing failures: 0
+RCV accession mismatches: 0
+Duplicate SCVs within XML: 0
+
+SCV VALIDATION
+Extracted SCV submissions: 2598
+Missing SCVs in original XML: 0
+Duplicate CSV RCV-SCV pairs: 0
+
+FIELD COMPARISON
+Classification mismatches: 0
+Review-status mismatches: 0
+Evaluation dates checked: 2487
+Evaluation-date mismatches: 0
+Missing evaluation dates: 111
+
+VALIDATION STATUS: PASSED

@@ -1,0 +1,73 @@
+BRCA GEE SENSITIVITY ANALYSIS
+
+Continuous_Exchangeable
+
+                               GEE Regression Results
+===================================================================================
+Dep. Variable:                  discordant   No. Observations:                  507
+Model:                                 GEE   No. clusters:                      282
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                   6
+Family:                           Binomial   Mean cluster size:                 1.8
+Dependence structure:         Exchangeable   Num. iterations:                    12
+Date:                     Mon, 07 Dec 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         15:57:18
+===========================================================================================
+                              coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------
+Intercept                  -2.4304      0.544     -4.470      0.000      -3.496      -1.365
+C(gene)[T.BRCA2]            0.4265      0.229      1.859      0.063      -0.023       0.876
+criteria_fraction_10pct     0.0769      0.047      1.648      0.099      -0.015       0.168
+log_scv_count               0.8313      0.237      3.513      0.000       0.368       1.295
+==============================================================================
+Skew:                          0.8941   Kurtosis:                      -1.0460
+Centered skew:                 0.2159   Centered kurtosis:              2.5096
+==============================================================================
+
+Continuous_Independence
+
+                               GEE Regression Results
+===================================================================================
+Dep. Variable:                  discordant   No. Observations:                  507
+Model:                                 GEE   No. clusters:                      282
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                   6
+Family:                           Binomial   Mean cluster size:                 1.8
+Dependence structure:         Independence   Num. iterations:                     2
+Date:                     Mon, 07 Dec 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         15:57:18
+===========================================================================================
+                              coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------
+Intercept                  -2.4003      0.628     -3.819      0.000      -3.632      -1.168
+C(gene)[T.BRCA2]            0.2192      0.236      0.928      0.353      -0.244       0.682
+criteria_fraction_10pct     0.0912      0.053      1.733      0.083      -0.012       0.194
+log_scv_count               0.6083      0.298      2.043      0.041       0.025       1.192
+==============================================================================
+Skew:                          0.9237   Kurtosis:                      -1.0766
+Centered skew:                 0.2558   Centered kurtosis:              2.6197
+==============================================================================
+
+Binary_Exchangeable
+
+                               GEE Regression Results
+===================================================================================
+Dep. Variable:                  discordant   No. Observations:                  507
+Model:                                 GEE   No. clusters:                      282
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                   6
+Family:                           Binomial   Mean cluster size:                 1.8
+Dependence structure:         Exchangeable   Num. iterations:                    12
+Date:                     Mon, 07 Dec 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         15:57:18
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                -2.2375      0.404     -5.545      0.000      -3.028      -1.447
+C(gene)[T.BRCA2]          0.4040      0.228      1.771      0.077      -0.043       0.851
+all_criteria_reviewed     0.5007      0.252      1.989      0.047       0.007       0.994
+log_scv_count             0.9567      0.260      3.678      0.000       0.447       1.467
+==============================================================================
+Skew:                          0.8967   Kurtosis:                      -1.0325
+Centered skew:                 0.2119   Centered kurtosis:              2.5455
+==============================================================================

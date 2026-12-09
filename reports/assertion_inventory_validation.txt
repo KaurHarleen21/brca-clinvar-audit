@@ -1,0 +1,62 @@
+BRCA CLINVAR AUDIT - INDEPENDENT ASSERTION INVENTORY VALIDATION
+========================================================================
+
+This validator independently parses the cached XML using only
+Python standard-library XML and CSV tools.
+It does not import the production collector or inventory builder.
+
+SOURCE COUNTS
+------------------------------------------------------------------------
+RCV XML files: 1836
+Relationship rows: 1836
+SCV assertions parsed from XML: 2723
+Assertion inventory rows: 2723
+Germline submissions in analysis CSV: 2598
+Duplicate source RCV-SCV pairs: 0
+
+CLASSIFICATION TYPE COUNTS FROM XML
+------------------------------------------------------------------------
+germline: 2598
+none: 117
+oncogenicity: 2
+somatic_clinical_impact: 6
+
+CLASSIFICATION STATUS COUNTS FROM XML
+------------------------------------------------------------------------
+classification_present: 2598
+no_germline_classification: 125
+
+INVENTORY COMPARISON
+------------------------------------------------------------------------
+XML SCVs missing from inventory: 0
+Unexpected inventory SCVs: 0
+Field mismatches: 0
+
+GERMLINE CSV COMPARISON
+------------------------------------------------------------------------
+Inventory germline SCVs missing from analysis CSV: 0
+Unexpected analysis CSV SCVs: 0
+Germline field mismatches: 0
+
+VALIDATION CHECKS
+------------------------------------------------------------------------
+PASS: xml_file_count
+PASS: relationship_count
+PASS: xml_relationship_accessions
+PASS: xml_parse_errors
+PASS: source_assertion_count
+PASS: inventory_assertion_count
+PASS: source_duplicate_pairs
+PASS: inventory_source_missing
+PASS: inventory_source_extra
+PASS: inventory_field_mismatches
+PASS: source_type_counts
+PASS: source_status_counts
+PASS: germline_submission_count
+PASS: germline_missing
+PASS: germline_extra
+PASS: germline_field_mismatches
+
+========================================================================
+VALIDATION STATUS: PASSED
+========================================================================

@@ -1,0 +1,26 @@
+gene,disagreement_status,individual_review_status,rcvs_in_outcome,rcvs_with_germline_submissions,rcvs_containing_this_status,scv_submission_count
+BRCA1,concordant,"criteria provided, single submitter",174,174,164,332
+BRCA1,concordant,no assertion criteria provided,174,174,50,72
+BRCA1,concordant,reviewed by expert panel,174,174,47,47
+BRCA1,concordant_among_classified_submissions,"criteria provided, single submitter",2,2,2,7
+BRCA1,concordant_among_classified_submissions,no assertion criteria provided,2,2,2,3
+BRCA1,concordant_among_classified_submissions,no classification provided,2,2,2,2
+BRCA1,discordant,"criteria provided, single submitter",61,61,58,130
+BRCA1,discordant,flagged submission,61,61,1,1
+BRCA1,discordant,no assertion criteria provided,61,61,21,39
+BRCA1,discordant,no classification provided,61,61,1,1
+BRCA1,discordant,reviewed by expert panel,61,61,9,9
+BRCA1,not_assessable,"criteria provided, single submitter",637,550,439,439
+BRCA1,not_assessable,no assertion criteria provided,637,550,61,61
+BRCA1,not_assessable,no classification provided,637,550,13,13
+BRCA1,not_assessable,reviewed by expert panel,637,550,37,37
+BRCA2,concordant,"criteria provided, single submitter",188,188,173,378
+BRCA2,concordant,no assertion criteria provided,188,188,51,86
+BRCA2,concordant,reviewed by expert panel,188,188,42,42
+BRCA2,discordant,"criteria provided, single submitter",84,84,83,200
+BRCA2,discordant,no assertion criteria provided,84,84,9,14
+BRCA2,discordant,reviewed by expert panel,84,84,2,2
+BRCA2,not_assessable,"criteria provided, single submitter",690,682,602,602
+BRCA2,not_assessable,no assertion criteria provided,690,682,42,42
+BRCA2,not_assessable,no classification provided,690,682,5,5
+BRCA2,not_assessable,reviewed by expert panel,690,682,34,34

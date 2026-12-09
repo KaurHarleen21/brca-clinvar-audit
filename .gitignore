@@ -227,3 +227,17 @@ __marimo__/
 
 # Downloaded ClinVar source data
 data/raw/
+
+# Local-only BRCA audit artefacts
+scripts/_audit_*.py
+data/processed/brca_gee_sensitivity_audit.csv
+data/processed/brca_gee_sensitivity_report_audit.txt
+data/processed/brca_review_status_gee_report_audit.txt
+data/processed/brca_review_status_gee_results_audit.csv
+data/processed/brca_statistical_comparison_audit.csv
+data/processed/brca_vcv_opportunity_comparison_audit.csv
+data/processed/brca_vcv_opportunity_summary_audit.csv
+data/processed/*_rebuild_check.*
+data/processed/pilot_submissions.csv
+data/processed/rcv_submissions.csv
+/PACKAGE_NOTES.txt

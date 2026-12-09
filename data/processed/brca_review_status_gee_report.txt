@@ -1,0 +1,48 @@
+BRCA1 AND BRCA2 REVIEW-STATUS GEE ANALYSIS
+
+MODEL B: OPPORTUNITY-ADJUSTED GEE
+
+                               GEE Regression Results
+===================================================================================
+Dep. Variable:                  discordant   No. Observations:                  507
+Model:                                 GEE   No. clusters:                      282
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                   6
+Family:                           Binomial   Mean cluster size:                 1.8
+Dependence structure:         Exchangeable   Num. iterations:                    12
+Date:                     Sun, 06 Dec 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         22:36:32
+===========================================================================================
+                              coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------
+Intercept                  -2.4304      0.544     -4.470      0.000      -3.496      -1.365
+C(gene)[T.BRCA2]            0.4265      0.229      1.859      0.063      -0.023       0.876
+criteria_fraction_10pct     0.0769      0.047      1.648      0.099      -0.015       0.168
+log_scv_count               0.8313      0.237      3.513      0.000       0.368       1.295
+==============================================================================
+Skew:                          0.8941   Kurtosis:                      -1.0460
+Centered skew:                 0.2159   Centered kurtosis:              2.5096
+==============================================================================
+
+MODEL A: GENE-ADJUSTED GEE
+
+                               GEE Regression Results
+===================================================================================
+Dep. Variable:                  discordant   No. Observations:                  507
+Model:                                 GEE   No. clusters:                      282
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                   6
+Family:                           Binomial   Mean cluster size:                 1.8
+Dependence structure:         Exchangeable   Num. iterations:                    10
+Date:                     Sun, 06 Dec 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         22:36:32
+===========================================================================================
+                              coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------
+Intercept                  -1.3454      0.416     -3.235      0.001      -2.161      -0.530
+C(gene)[T.BRCA2]            0.4140      0.225      1.840      0.066      -0.027       0.855
+criteria_fraction_10pct     0.0363      0.043      0.846      0.398      -0.048       0.121
+==============================================================================
+Skew:                          0.9331   Kurtosis:                      -1.0742
+Centered skew:                 0.2997   Centered kurtosis:              2.7183
+==============================================================================

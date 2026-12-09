@@ -1,0 +1,3 @@
+metric,brca1_events,brca1_total,brca1_proportion,brca1_ci_lower,brca1_ci_upper,brca2_events,brca2_total,brca2_proportion,brca2_ci_lower,brca2_ci_upper,difference_brca2_minus_brca1,difference_ci_lower,difference_ci_upper,odds_ratio_brca2_vs_brca1,fisher_exact_p_value,holm_adjusted_p_value
+VCV assessability,125,400,0.3125,0.269,0.3595,157,400,0.3925,0.3459,0.4412,0.08,0.0138,0.1452,1.4214,0.021702429942359748,0.043405
+Discordance among assessable VCVs,46,125,0.368,0.2886,0.4553,73,157,0.465,0.3887,0.5429,0.097,-0.0189,0.2082,1.4925,0.11514694715344262,0.115147

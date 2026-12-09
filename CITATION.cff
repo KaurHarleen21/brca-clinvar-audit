@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or adapt its analysis workflow, please cite it using the metadata in this file."
+title: "BRCA ClinVar Audit"
+type: software
+authors:
+  - family-names: Kaur
+    given-names: Harleen
+abstract: >-
+  BRCA ClinVar Audit is a Python-based computational workflow for examining
+  submitter-reported clinical classifications in selected BRCA1 and BRCA2
+  ClinVar records. It retrieves and parses ClinVar variant records, links
+  variant-level (VCV), variant-condition (RCV), and submitter-assertion (SCV)
+  records, validates extracted assertions against archived XML, applies
+  rule-based classification harmonisation, and performs exploratory
+  statistical analyses of submitter-reported disagreement and assessability.
+  The workflow is intended for research and reproducibility, not clinical
+  interpretation or medical decision-making.
+keywords:
+  - bioinformatics
+  - BRCA1
+  - BRCA2
+  - ClinVar
+  - computational biology
+  - statistical genomics
+  - variant interpretation
+repository-code: "https://github.com/KaurHarleen21/brca-clinvar-audit"
+license: MIT

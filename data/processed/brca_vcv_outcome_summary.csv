@@ -1,0 +1,801 @@
+gene,vcv,variant,total_rcv_count,assessable_rcv_count,concordant_rcv_count,partially_concordant_rcv_count,discordant_rcv_count,not_assessable_rcv_count,has_assessable_rcv,has_discordant_rcv,mixed_rcv_outcomes,vcv_outcome
+BRCA1,VCV000017676.79,NM_007294.4(BRCA1):c.4327C>G (p.Arg1443Gly),7,5,3,0,2,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000037401.20,NM_007294.4(BRCA1):c.1340_1341insG (p.His448fs),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000037420.61,NM_007294.4(BRCA1):c.1534C>T (p.Leu512Phe),8,5,3,0,2,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000037475.29,NM_007294.4(BRCA1):c.2563C>T (p.Gln855Ter),5,4,4,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000037486.42,NM_007294.4(BRCA1):c.2726A>T (p.Asn909Ile),9,4,0,0,4,5,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000037612.41,NM_007294.4(BRCA1):c.4816A>G (p.Lys1606Glu),7,5,3,0,2,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000037670.36,NM_007294.4(BRCA1):c.5434C>G (p.Pro1812Ala),6,3,2,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000054112.5,NM_007294.4(BRCA1):c.1064A>G (p.Lys355Arg),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000054137.6,NM_007294.4(BRCA1):c.1121_1123delinsT (p.Thr374fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000054202.19,NM_007294.4(BRCA1):c.1326T>A (p.Cys442Ter),5,4,4,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000054227.32,NM_007294.4(BRCA1):c.1381T>C (p.Phe461Leu),6,3,2,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000054282.3,NM_007294.4(BRCA1):c.1517_1521del (p.Arg506fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000054308.3,NM_007294.4(BRCA1):c.160del (p.Gln54fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000054314.8,NM_007294.4(BRCA1):c.1631A>C (p.Gln544Pro),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000054319.4,NM_007294.4(BRCA1):c.1655G>T (p.Gly552Val),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000054506.42,NM_007294.4(BRCA1):c.2222C>G (p.Ser741Cys),6,4,2,0,2,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000054545.13,NM_007294.4(BRCA1):c.2354T>A (p.Leu785Ter),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000054566.18,NM_007294.4(BRCA1):c.2420C>A (p.Ala807Glu),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000054616.6,NM_007294.4(BRCA1):c.2603C>A (p.Ser868Ter),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000054623.15,NM_007294.4(BRCA1):c.2632G>A (p.Ala878Thr),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000054682.3,NM_007294.4(BRCA1):c.2798_2799del (p.Gly933fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000054711.4,NM_007294.4(BRCA1):c.2899A>T (p.Thr967Ser),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000054726.17,NM_007294.4(BRCA1):c.2934del (p.Arg979fs),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000054731.10,NM_007294.4(BRCA1):c.2955del (p.Ile986fs),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000054744.26,NM_007294.4(BRCA1):c.2999del (p.Glu1000fs),4,3,3,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000054753.33,NM_007294.4(BRCA1):c.302-2del,5,4,4,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000054755.70,NM_007294.4(BRCA1):c.3022A>G (p.Met1008Val),7,5,4,1,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000054759.14,NM_007294.4(BRCA1):c.3040A>G (p.Met1014Val),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000054788.6,NM_007294.4(BRCA1):c.3169_3172del (p.Ser1057fs),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000054793.3,NM_007294.4(BRCA1):c.3183del (p.Ile1061fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000055116.5,NM_007294.4(BRCA1):c.4163_4166del (p.Gln1388fs),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055125.80,NM_007294.4(BRCA1):c.4183C>T (p.Gln1395Ter),8,5,4,1,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055161.4,NM_007294.4(BRCA1):c.4287C>A (p.Tyr1429Ter),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055181.2,NM_007294.4(BRCA1):c.4357+6T>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000055190.2,NM_007294.4(BRCA1):c.4396del (p.Ser1466fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000055199.4,NM_007294.4(BRCA1):c.4435del (p.Val1479fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000055210.44,NM_007294.4(BRCA1):c.4484+14A>G,8,4,3,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000055217.11,NM_007294.4(BRCA1):c.44T>C (p.Ile15Thr),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055238.28,NM_007294.4(BRCA1):c.4611_4612insG (p.Gln1538fs),4,3,3,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055241.4,NM_007294.4(BRCA1):c.4621G>T (p.Glu1541Ter),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055247.25,NM_007294.4(BRCA1):c.463C>G (p.Gln155Glu),6,3,2,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000055314.33,NM_007294.4(BRCA1):c.4910C>T (p.Pro1637Leu),7,4,2,0,2,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000055372.14,NM_007294.4(BRCA1):c.5071dup (p.Thr1691fs),2,2,2,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055373.7,NM_007294.4(BRCA1):c.5072C>G (p.Thr1691Arg),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055389.17,NM_007294.4(BRCA1):c.5085T>A (p.Phe1695Leu),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000055394.15,NM_007294.4(BRCA1):c.5091_5092del (p.Cys1697_Glu1698delinsTer),3,3,3,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055485.6,NM_007294.4(BRCA1):c.5256A>C (p.Ala1752=),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA1,VCV000055508.24,NM_007294.4(BRCA1):c.5289del (p.Gly1763_Leu1764insTer),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055574.15,NM_007294.4(BRCA1):c.5425_5430del (p.Val1809_Val1810del),3,2,2,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055605.38,NM_007294.4(BRCA1):c.5506G>A (p.Glu1836Lys),7,3,1,0,2,4,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000055614.11,NM_007294.4(BRCA1):c.5527G>C (p.Ala1843Pro),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA1,VCV000055621.29,NM_007294.4(BRCA1):c.5538G>A (p.Gln1846=),6,4,3,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000055631.27,NM_007294.4(BRCA1):c.5561T>C (p.Leu1854Pro),6,2,2,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055672.39,NM_007294.4(BRCA1):c.694G>A (p.Asp232Asn),6,4,1,0,3,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000055676.36,NM_007294.4(BRCA1):c.69_79delGTGTCCCATCT (p.Cys24fs),5,4,4,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055693.22,NM_007294.4(BRCA1):c.763G>T (p.Glu255Ter),5,1,1,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055701.8,NM_007294.4(BRCA1):c.788G>T (p.Gly263Val),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000055744.34,NM_007294.4(BRCA1):c.895_896del (p.Val299fs),5,5,5,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055764.5,NM_007294.4(BRCA1):c.959_960del (p.Arg320fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000055769.24,NM_007294.4(BRCA1):c.97G>C (p.Glu33Gln),8,2,1,0,1,6,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000091582.22,NM_007294.4(BRCA1):c.2299A>T (p.Ser767Cys),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000091644.35,NM_007294.4(BRCA1):c.5277+1del,4,4,4,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000091650.28,NM_007294.4(BRCA1):c.5458G>A (p.Gly1820Ser),4,2,1,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000091714.2,NP_009225.1(BRCA1):p.Lys970Asn,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000091717.2,NP_009225.1(BRCA1):p.Ser316Arg,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000091722.2,NP_009225.1(BRCA1):p.Trp1782Ter,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000096947.22,NM_007294.4(BRCA1):c.5276A>G (p.Lys1759Arg),3,2,0,0,2,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000125593.23,NM_007294.4(BRCA1):c.2868del (p.Gln957fs),2,2,2,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000125721.2,NM_007294.4(BRCA1):c.4675+31C>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000125739.3,NM_007294.4(BRCA1):c.4986+68A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000125807.9,NM_007294.4(BRCA1):c.5241del (p.Gly1748fs),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000125889.26,NM_007294.4(BRCA1):c.548-58del,6,3,1,0,2,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000141615.4,NM_007294.4(BRCA1):c.4466A>G (p.Lys1489Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000142301.31,NM_007294.4(BRCA1):c.4735C>G (p.Pro1579Ala),6,2,0,0,2,4,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000142303.35,NM_007294.4(BRCA1):c.2638G>C (p.Glu880Gln),5,2,1,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000142628.26,NM_007294.4(BRCA1):c.889A>G (p.Met297Val),5,2,1,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000156196.16,NM_007294.4(BRCA1):c.5401G>A (p.Gly1801Ser),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000184980.25,NM_007294.4(BRCA1):c.4710C>T (p.Leu1570=),7,1,1,0,0,6,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000185425.38,NM_007294.4(BRCA1):c.699A>G (p.Val233=),5,3,3,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000185582.24,NM_007294.4(BRCA1):c.2295G>A (p.Glu765=),5,2,2,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000186090.23,NM_007294.4(BRCA1):c.2398_2401del (p.Lys800fs),5,0,0,0,0,5,False,False,False,not_assessable
+BRCA1,VCV000186397.20,NM_007294.4(BRCA1):c.2407_2408del (p.Gln804fs),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000186979.11,NM_007294.4(BRCA1):c.4894G>T (p.Val1632Leu),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000187111.23,NM_007294.4(BRCA1):c.5571_5579del (p.Gln1857_Pro1859del),6,2,1,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000187466.10,NM_007294.4(BRCA1):c.5027T>G (p.Leu1676Ter),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000188204.31,NM_007294.4(BRCA1):c.1802A>G (p.His601Arg),6,2,1,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000188410.35,NM_007294.4(BRCA1):c.3093T>A (p.Ile1031=),6,3,3,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000209221.3,NM_007294.3(BRCA1):c.*5678_*5679insAT,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000209229.3,NM_007294.3(BRCA1):c.*2602C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000209248.6,NM_007294.4(BRCA1):c.5333-153A>G,3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000209327.2,NM_007294.4(BRCA1):c.5075-965A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000209453.5,NM_007294.4(BRCA1):c.548-293G>A,6,0,0,0,0,6,False,False,False,not_assessable
+BRCA1,VCV000209533.2,NM_007294.4(BRCA1):c.134+296C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000209572.4,NM_007294.4(BRCA1):c.80+379C>T,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000220258.26,NM_007294.4(BRCA1):c.287A>G (p.Asp96Gly),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000220462.25,NM_007294.4(BRCA1):c.81-18C>A,3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000220539.24,NM_007294.4(BRCA1):c.2496A>T (p.Pro832=),6,2,2,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000223566.4,NM_007294.4(BRCA1):c.4358-2858G>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000223577.4,NM_007294.4(BRCA1):c.4676-487G>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000231268.22,NM_007294.4(BRCA1):c.4603G>A (p.Glu1535Lys),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000231289.17,NM_007294.4(BRCA1):c.2717del (p.Lys906fs),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000231951.6,NM_007294.4(BRCA1):c.2680A>T (p.Lys894Ter),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000240776.10,NM_007294.4(BRCA1):c.1799del (p.Ile600fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000240807.19,NM_007294.4(BRCA1):c.4737T>C (p.Pro1579=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000240821.14,NM_007294.4(BRCA1):c.5383C>T (p.Leu1795Phe),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000245678.16,NM_007294.4(BRCA1):c.548-15G>A,4,0,0,0,0,4,False,False,False,not_assessable
+BRCA1,VCV000246134.20,NM_007294.4(BRCA1):c.5368del (p.Ser1790fs),5,3,3,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000246265.1,NM_007294.4(BRCA1):c.-19-17_-19-13delinsAA,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000252386.12,NM_007294.4(BRCA1):c.103G>T (p.Val35Phe),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000252878.20,NM_007294.4(BRCA1):c.4185+8G>C,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000252896.2,NP_009225.1(BRCA1):p.Ser864Ter,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000254089.1,NM_007294.3(BRCA1):c.-19-?_5406+?dup,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000254370.3,NM_007294.4(BRCA1):c.205dup (p.Thr69fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000254380.20,NM_007294.4(BRCA1):c.784C>T (p.Gln262Ter),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000254383.17,NM_007294.4(BRCA1):c.875del (p.Leu292fs),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000254458.5,NM_007294.4(BRCA1):c.4895_4896del (p.Val1632fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000264778.2,NM_007294.4(BRCA1):c.441+1734G>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000264831.2,NM_007294.4(BRCA1):c.135-332C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000264848.2,NM_007294.4(BRCA1):c.4675+1455dup,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000264851.2,NM_007294.4(BRCA1):c.5277+2029G>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000266133.6,NM_007294.4(BRCA1):c.1044_1045insTCAC (p.Glu349fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266174.7,NM_007294.4(BRCA1):c.1575del (p.Gln526fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266177.6,NM_007294.4(BRCA1):c.1637_1685delinsGAAAG (p.Met546fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266235.6,NM_007294.4(BRCA1):c.2198dup (p.Lys734fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266262.11,NM_007294.4(BRCA1):c.2429dup (p.Asn810fs),2,2,2,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266286.7,NM_007294.4(BRCA1):c.2637del (p.Glu880fs),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266309.6,NM_007294.4(BRCA1):c.2850dup (p.Arg951Ter),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266352.6,NM_007294.4(BRCA1):c.330_331insA (p.Glu111fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266458.6,NM_007294.4(BRCA1):c.4206_4207del (p.His1402fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266460.10,NM_007294.4(BRCA1):c.4218del (p.Lys1406fs),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266488.11,NM_007294.4(BRCA1):c.4622_4623del (p.Glu1541fs),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266509.6,NM_007294.4(BRCA1):c.5013dup (p.His1672fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266521.7,NM_007294.4(BRCA1):c.5065dup (p.Met1689fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266540.7,NM_007294.4(BRCA1):c.5267_5268insC (p.Gln1756fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000266567.16,NM_007294.4(BRCA1):c.689_692del (p.Glu230fs),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000371817.44,NM_007294.4(BRCA1):c.5407-25T>A,7,4,2,0,2,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000371973.6,NM_007294.4(BRCA1):c.5074+23A>G,2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000373842.5,NM_007294.4(BRCA1):c.135-1206_441+1607del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000373849.4,NM_007294.4(BRCA1):c.4986+890_5075-984del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000373852.4,NM_007294.4(BRCA1):c.4986+955_5074+751del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000373855.3,NG_005905.2:g.152586_159830delins27,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000379002.14,NM_007294.4(BRCA1):c.547+14G>A,2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000379110.23,NM_007294.4(BRCA1):c.5278-20C>T,4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000381500.62,NM_007294.4(BRCA1):c.3153T>C (p.Thr1051=),6,3,3,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000388548.20,NM_007294.4(BRCA1):c.3003A>G (p.Glu1001=),3,2,2,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000409370.16,NM_007294.4(BRCA1):c.5259A>T (p.Arg1753Ser),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000415592.13,NM_007294.4(BRCA1):c.5075-11T>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000415594.12,NM_007294.4(BRCA1):c.5152+11T>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000415597.12,NM_007294.4(BRCA1):c.301+9T>C,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000415602.12,NM_007294.4(BRCA1):c.4113G>T (p.Gly1371=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000415603.18,NM_007294.4(BRCA1):c.4815G>A (p.Leu1605=),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000422874.21,NM_007294.4(BRCA1):c.2964A>G (p.Ser988=),6,1,1,0,0,5,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000427318.18,NM_007294.4(BRCA1):c.1563A>G (p.Ala521=),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000431206.2,NM_007294.4(BRCA1):c.1132_1135del (p.Ser378fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000431212.2,NM_007294.4(BRCA1):c.1391_1392insG (p.Tyr465fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000433687.4,NM_007294.4(BRCA1):c.301+146A>C,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000433720.3,NM_007294.4(BRCA1):c.4987-33C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000462544.15,NM_007294.4(BRCA1):c.1039C>T (p.Leu347=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000462635.11,NM_007294.4(BRCA1):c.4168G>A (p.Asp1390Asn),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000462666.25,NM_007294.4(BRCA1):c.5260G>C (p.Glu1754Gln),4,2,1,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000462683.17,NM_007294.4(BRCA1):c.654G>A (p.Leu218=),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000479195.10,NM_007294.4(BRCA1):c.785A>G (p.Gln262Arg),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000482888.19,NM_007294.4(BRCA1):c.1257A>G (p.Val419=),5,0,0,0,0,5,False,False,False,not_assessable
+BRCA1,VCV000482891.15,NM_007294.4(BRCA1):c.4132G>T (p.Val1378Phe),3,2,1,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000487657.4,NM_007294.4(BRCA1):c.38_39delinsGGG (p.Asn13fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000491105.9,NM_007294.4(BRCA1):c.5280C>T (p.Ile1760=),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000491130.4,NM_007294.4(BRCA1):c.5333-269dup,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000491150.4,NM_007294.4(BRCA1):c.5333-426C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000491164.4,NM_007294.4(BRCA1):c.5333-511C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000491165.4,NM_007294.4(BRCA1):c.5333-514T>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000496384.13,NM_007294.4(BRCA1):c.4427A>C (p.Lys1476Thr),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000545618.6,NM_007294.4(BRCA1):c.2867del (p.Ser956fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000548157.3,NM_007294.4(BRCA1):c.2557_2558insTTCACTTTTC (p.Asp853fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000548230.2,NM_007294.4(BRCA1):c.72_73insGTCT (p.Pro25fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000548283.2,NM_007294.4(BRCA1):c.3196dup (p.Glu1066fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000548290.2,NM_007294.4(BRCA1):c.1341_1342insG (p.His448fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000548314.17,NM_007294.4(BRCA1):c.1521_1531del (p.Thr509fs),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000560854.6,NM_007294.4(BRCA1):c.2774T>C (p.Ile925Thr),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000580736.28,NM_007294.4(BRCA1):c.121C>T (p.His41Tyr),5,4,4,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000617480.34,NM_007294.4(BRCA1):c.4356del (p.Ala1453fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000619624.17,NM_007294.4(BRCA1):c.2538A>C (p.Glu846Asp),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000628401.15,NM_007294.4(BRCA1):c.5193+11G>T,3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000628453.8,NM_007294.4(BRCA1):c.4186-19C>G,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000628537.19,NM_007294.4(BRCA1):c.3184G>A (p.Gly1062Ser),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000628641.13,NM_007294.4(BRCA1):c.5383C>A (p.Leu1795Ile),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV000628720.3,NM_007294.4(BRCA1):c.5333-423C>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000629064.6,NM_007294.4(BRCA1):c.1106A>T (p.Asp369Val),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA1,VCV000630496.4,NM_007294.4(BRCA1):c.5333-469T>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000633607.2,NM_007294.4(BRCA1):c.4185+1del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000653845.10,NM_007294.4(BRCA1):c.4199T>A (p.Met1400Lys),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000662612.12,NM_007294.4(BRCA1):c.765G>C (p.Glu255Asp),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000663808.10,NM_007294.4(BRCA1):c.4105G>C (p.Ala1369Pro),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000747983.18,NM_007294.4(BRCA1):c.1161C>T (p.Ser387=),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA1,VCV000749133.14,NM_007294.4(BRCA1):c.4097-11T>G,3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000758707.16,NM_007294.4(BRCA1):c.1536T>C (p.Leu512=),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000801078.14,NM_007294.4(BRCA1):c.458G>A (p.Ser153Asn),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000801089.12,NM_007294.4(BRCA1):c.894T>C (p.Asn298=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000820005.9,NM_007294.4(BRCA1):c.1752T>A (p.Ala584=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000825179.18,NM_007294.4(BRCA1):c.4796C>T (p.Ala1599Val),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000825665.20,NM_007294.4(BRCA1):c.5341G>A (p.Glu1781Lys),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA1,VCV000825736.48,NM_007294.4(BRCA1):c.5441C>A (p.Ala1814Asp),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000825811.9,NM_007294.4(BRCA1):c.5536C>A (p.Gln1846Lys),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000826298.5,NM_007294.4(BRCA1):c.628C>G (p.Gln210Glu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000826617.8,NM_007294.4(BRCA1):c.677G>C (p.Cys226Ser),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA1,VCV000827148.6,NM_007294.4(BRCA1):c.75del (p.Ile26fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000844181.16,NM_007294.4(BRCA1):c.5399T>G (p.Leu1800Arg),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000853644.15,NM_007294.4(BRCA1):c.5551G>A (p.Asp1851Asn),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000864897.3,NM_007294.4(BRCA1):c.5064T>G (p.Val1688=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000864951.3,NM_007294.4(BRCA1):c.5101C>G (p.Leu1701Val),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865034.3,NM_007294.4(BRCA1):c.42C>G (p.Val14=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865124.3,NM_007294.4(BRCA1):c.5193+17A>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865133.4,NM_007294.4(BRCA1):c.113A>T (p.Lys38Met),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000865171.3,NM_007294.4(BRCA1):c.134+21T>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865202.3,NM_007294.4(BRCA1):c.151C>G (p.Leu51Val),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865207.3,NM_007294.4(BRCA1):c.153T>C (p.Leu51=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865228.3,NM_007294.4(BRCA1):c.177A>G (p.Ser59=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865291.3,NM_007294.4(BRCA1):c.218T>G (p.Leu73Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865301.12,NM_007294.4(BRCA1):c.229A>C (p.Thr77Pro),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000865347.3,NM_007294.4(BRCA1):c.5333-10T>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865353.3,NM_007294.4(BRCA1):c.269T>A (p.Ile90Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865425.7,NM_007294.4(BRCA1):c.4927A>G (p.Thr1643Ala),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000865442.3,NM_007294.4(BRCA1):c.5406+15C>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865518.3,NM_007294.4(BRCA1):c.5440G>T (p.Ala1814Ser),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865523.3,NM_007294.4(BRCA1):c.5006C>G (p.Ala1669Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865561.3,NM_007294.4(BRCA1):c.213-4T>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865585.11,NM_007294.4(BRCA1):c.233G>A (p.Arg78Lys),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000865660.3,NM_007294.4(BRCA1):c.4896G>T (p.Val1632=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865727.3,NM_007294.4(BRCA1):c.5407-14T>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865730.10,NM_007294.4(BRCA1):c.5407-13C>A,3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000865736.3,NM_007294.4(BRCA1):c.4964C>G (p.Ser1655Cys),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000865747.3,NM_007294.4(BRCA1):c.4976C>A (p.Pro1659Gln),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867276.3,NM_007294.4(BRCA1):c.5249A>C (p.Lys1750Thr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867356.5,NM_007294.4(BRCA1):c.223G>A (p.Glu75Lys),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000867450.16,NM_007294.4(BRCA1):c.81-12C>A,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000867472.4,NM_007294.4(BRCA1):c.90G>C (p.Leu30Phe),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000867509.3,NM_007294.4(BRCA1):c.126A>G (p.Ile42Met),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867550.5,NM_007294.4(BRCA1):c.5467+17T>A,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000867588.3,NM_007294.4(BRCA1):c.5482T>A (p.Cys1828Ser),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867591.8,NM_007294.4(BRCA1):c.5067G>C (p.Met1689Ile),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000867619.3,NM_007294.4(BRCA1):c.5517G>T (p.Leu1839Phe),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867694.3,NM_007294.4(BRCA1):c.23T>G (p.Val8Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867750.4,NM_007294.4(BRCA1):c.79T>C (p.Cys27Arg),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000867916.3,NM_007294.4(BRCA1):c.5274A>C (p.Arg1758Ser),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867940.3,NM_007294.4(BRCA1):c.202A>C (p.Ile68Leu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867960.3,NM_007294.4(BRCA1):c.213-10T>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867972.3,NM_007294.4(BRCA1):c.214A>C (p.Ser72Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000867998.3,NM_007294.4(BRCA1):c.5331A>G (p.Thr1777=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868022.4,NM_007294.4(BRCA1):c.5338C>G (p.Leu1780Val),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000868056.6,NM_007294.4(BRCA1):c.5406A>G (p.Thr1802=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000868057.3,NM_007294.4(BRCA1):c.5406+8T>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868068.8,NM_007294.4(BRCA1):c.5407-12C>T,2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000868101.3,NM_007294.4(BRCA1):c.4999A>C (p.Lys1667Gln),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868105.3,NM_007294.4(BRCA1):c.5461T>G (p.Phe1821Val),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868106.3,NM_007294.4(BRCA1):c.5462T>A (p.Phe1821Tyr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868108.3,NM_007294.4(BRCA1):c.5462T>G (p.Phe1821Cys),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868127.3,NM_007294.4(BRCA1):c.5193+2T>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868154.3,NM_007294.4(BRCA1):c.5193+25A>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868199.13,NM_007294.4(BRCA1):c.5224A>C (p.Asn1742His),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000868206.3,NM_007294.4(BRCA1):c.135-6T>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868278.6,NM_007294.4(BRCA1):c.204A>G (p.Ile68Met),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000868287.5,NM_007294.4(BRCA1):c.5288G>C (p.Gly1763Ala),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000868315.9,NM_007294.4(BRCA1):c.253G>A (p.Glu85Lys),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000868335.21,NM_007294.4(BRCA1):c.5333-13A>G,3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000868346.5,NM_007294.4(BRCA1):c.283C>A (p.Leu95Ile),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000868376.4,NM_007294.4(BRCA1):c.4891A>C (p.Ser1631Arg),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000868396.8,NM_007294.4(BRCA1):c.4911A>G (p.Pro1637=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV000868466.3,NM_007294.4(BRCA1):c.4977A>T (p.Pro1659=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868468.3,NM_007294.4(BRCA1):c.4978G>C (p.Glu1660Gln),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868563.5,NM_007294.4(BRCA1):c.5049G>A (p.Glu1683=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000868566.3,NM_007294.4(BRCA1):c.5472T>G (p.Ile1824Met),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868626.12,NM_007294.4(BRCA1):c.5530C>T (p.Leu1844Phe),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000868711.3,NM_007294.4(BRCA1):c.5147A>T (p.Tyr1716Phe),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868730.3,NM_007294.4(BRCA1):c.48T>G (p.Asn16Lys),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868760.3,NM_007294.4(BRCA1):c.5153-2A>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868831.3,NM_007294.4(BRCA1):c.301T>A (p.Tyr101Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868842.3,NM_007294.4(BRCA1):c.4905G>C (p.Glu1635Asp),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868848.3,NM_007294.4(BRCA1):c.4916T>A (p.Leu1639Ter),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868909.3,NM_007294.4(BRCA1):c.5456A>C (p.Asn1819Thr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868912.3,NM_007294.4(BRCA1):c.5457T>G (p.Asn1819Lys),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000868925.4,NM_007294.4(BRCA1):c.5467+2T>A,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000868945.3,NM_007294.4(BRCA1):c.5467+21T>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000869020.3,NM_007294.4(BRCA1):c.5094A>T (p.Glu1698Asp),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000869034.3,NM_007294.4(BRCA1):c.-15T>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000869042.8,NM_007294.4(BRCA1):c.5555C>G (p.Thr1852Ser),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000869084.6,NM_007294.4(BRCA1):c.29A>G (p.Glu10Gly),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000918448.3,NM_007294.4(BRCA1):c.5333-44A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000920309.10,NM_007294.4(BRCA1):c.299A>C (p.Glu100Ala),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV000923111.3,NM_007294.4(BRCA1):c.*7C>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000925098.6,NM_007294.4(BRCA1):c.2687G>T (p.Ser896Ile),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA1,VCV000925508.3,NM_007294.4(BRCA1):c.5333-547_5333-546del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV000955992.13,NM_007294.4(BRCA1):c.2200A>G (p.Lys734Glu),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV000993168.2,NM_007294.3:c.-232_*1383del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001009272.11,NM_007294.4(BRCA1):c.4445A>C (p.Asp1482Ala),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001019499.12,NM_007294.4(BRCA1):c.370ATC[1] (p.Ile125del),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA1,VCV001045169.13,NM_007294.4(BRCA1):c.449C>G (p.Thr150Ser),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001054679.27,NM_007294.4(BRCA1):c.4357+3G>A,3,2,2,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV001058491.12,NM_007294.4(BRCA1):c.883G>T (p.Asp295Tyr),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001069352.3,NC_000017.10:g.(?_41242941)_(41267816_?)del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001071268.3,NM_007294.4(BRCA1):c.2145_2152del (p.Thr715_Ser716insTer),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001072881.11,NM_007294.4(BRCA1):c.5027_5028insCTTTTTCTTTTTTTTCTTTTNNNNNNNNNNGATCTCCTGACCTCGTGATCCGCCCGCCTCGGCCTCCCAAAGTGCTGGGATTACAGGCGTGAGCCACCGCGCCCGGCCCACCACATCACTTT (p.Leu1676delinsPhePhePhePhePhePhePheXaaXaaXaaXaaIleSerTer),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001073703.10,NM_007294.4(BRCA1):c.1099del (p.Thr367fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001081672.12,NM_007294.4(BRCA1):c.2841A>G (p.Lys947=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001109657.12,NM_007294.4(BRCA1):c.2517C>T (p.His839=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001130197.10,NM_007294.4(BRCA1):c.670+13T>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001151513.19,NM_007294.4(BRCA1):c.1818T>G (p.Pro606=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001172431.11,NM_007294.4(BRCA1):c.5407-14_5407-13dup,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001192261.10,NM_007294.4(BRCA1):c.2624del (p.Pro875fs),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV001275828.11,NM_007294.4(BRCA1):c.5153-35C>T,2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV001325669.3,NM_007294.4(BRCA1):c.593+95C>A,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001327189.3,NM_007294.4(BRCA1):c.4987-195_4987-194insTT,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001331971.3,NM_007294.4(BRCA1):c.528G>C (p.Thr176=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001336422.4,NM_007294.4(BRCA1):c.*1336A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001410828.11,NM_007294.4(BRCA1):c.4710_4740dup (p.Glu1581delinsLeuLeuTer),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001429911.7,NM_007294.4(BRCA1):c.2136_2140del (p.Cys712_Asn714delinsTer),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001451303.7,NM_007294.4(BRCA1):c.1740_1741insCCATCCTGGCTAACAAGGTGAAACCCCGTCTCTACTAAAAATACAAAAAATTAGCCGGGCGCGGTGGCGGGCGCCTGTAGTCCCAGCTACTCGGGAGGCTGAGGCAGGAGAATNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAGAATCTGCTTTC (p.Lys581delinsProSerTrpLeuThrArgTer),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001460451.7,NC_000017.10:g.(?_41239343)_(41245904_?)del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001504250.10,NM_007294.4(BRCA1):c.3077T>C (p.Ile1026Thr),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV001551107.9,NM_007294.4(BRCA1):c.5153-10_5153-9insAACCTTT,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001554722.9,NM_007294.4(BRCA1):c.4257A>G (p.Glu1419=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001599899.9,NM_007294.4(BRCA1):c.4097-11del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001648680.9,NM_007294.4(BRCA1):c.548-12del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001664374.10,NM_007294.4(BRCA1):c.528G>T (p.Thr176=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001692965.6,NM_007294.4(BRCA1):c.372C>T (p.Ile124=),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA1,VCV001697607.9,NM_007294.4(BRCA1):c.441+18CTT[8],2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001739155.3,NM_007294.4(BRCA1):c.425C>T (p.Pro142Leu),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001740509.2,NM_007294.4(BRCA1):c.4425C>G (p.Asp1475Glu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001743283.2,NM_007294.4(BRCA1):c.4810C>A (p.Gln1604Lys),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001743858.2,NM_007294.4(BRCA1):c.4890A>G (p.Glu1630=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001752934.2,NM_007294.4(BRCA1):c.633A>G (p.Gly211=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001770019.2,NM_007294.4(BRCA1):c.1326T>C (p.Cys442=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001783675.2,NM_007294.4(BRCA1):c.1974del (p.Met658fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001789533.2,NM_007294.4(BRCA1):c.2319T>C (p.Pro773=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001793452.4,NM_007294.4(BRCA1):c.2588T>C (p.Val863Ala),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA1,VCV001794369.10,NM_007294.4(BRCA1):c.1108G>T (p.Val370Phe),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV001796594.2,NM_007294.4(BRCA1):c.2831_2835del (p.Cys944fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV001798175.7,NM_007294.4(BRCA1):c.2961del (p.Lys987fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001804789.6,NM_007294.4(BRCA1):c.329A>G (p.Lys110Arg),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV001946625.8,NM_007294.4(BRCA1):c.1972A>G (p.Met658Val),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV002030449.9,NM_007294.4(BRCA1):c.4359A>C (p.Ala1453=),5,0,0,0,0,5,False,False,False,not_assessable
+BRCA1,VCV002035972.4,NM_007294.4(BRCA1):c.5026_5034del (p.Thr1677_Leu1679del),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002037533.8,NM_007294.4(BRCA1):c.3176A>G (p.Asn1059Ser),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV002050082.6,NM_007294.4(BRCA1):c.3142G>T (p.Gly1048Cys),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV002056143.4,NM_007294.4(BRCA1):c.1865del (p.Ala622fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002064438.7,NM_007294.4(BRCA1):c.1459G>A (p.Val487Ile),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA1,VCV002092263.4,NM_007294.4(BRCA1):c.1200T>C (p.Asp400=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002129863.4,NM_007294.4(BRCA1):c.4309dup (p.Ser1437fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002133413.4,NM_007294.4(BRCA1):c.4612C>G (p.Gln1538Glu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002450662.5,NM_007294.4(BRCA1):c.1366A>C (p.Ile456Leu),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV002450690.2,NM_007294.4(BRCA1):c.3050A>C (p.Glu1017Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002573305.1,NM_007294.4(BRCA1):c.4231del (p.Met1411fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002585820.4,NM_007294.4(BRCA1):c.2861T>C (p.Leu954Pro),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV002585838.2,NM_007294.4(BRCA1):c.1360A>C (p.Ser454Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002680225.3,NM_007294.4(BRCA1):c.2844_2845del (p.Gly949fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV002692266.1,NM_007294.4(BRCA1):c.5193+39_5193+42del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002693360.3,NM_007294.4(BRCA1):c.5572A>G (p.Ile1858Val),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002696479.3,NM_007294.4(BRCA1):c.1503A>G (p.Lys501=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002734229.3,NM_007294.4(BRCA1):c.4711T>C (p.Phe1571Leu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002750011.3,NM_007294.4(BRCA1):c.554A>T (p.Asp185Val),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002760114.3,NM_007294.4(BRCA1):c.1968C>G (p.Asn656Lys),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002762918.3,NM_007294.4(BRCA1):c.670+20A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002768904.3,NM_007294.4(BRCA1):c.2676A>G (p.Leu892=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002774861.2,NM_007294.4(BRCA1):c.1234G>C (p.Val412Leu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002814197.3,NM_007294.4(BRCA1):c.969A>C (p.Gly323=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002815522.3,NM_007294.4(BRCA1):c.1548T>G (p.Asp516Glu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002851937.3,NM_007294.4(BRCA1):c.1144del (p.Val382fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV002919981.3,NM_007294.4(BRCA1):c.1515A>G (p.Lys505=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003069238.1,NM_007294.4(BRCA1):c.764A>G (p.Glu255Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003226125.1,NM_007294.4(BRCA1):c.2886A>G (p.Glu962=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003226153.1,NM_007294.4(BRCA1):c.4322_4323delinsGATTT (p.Asp1441delinsGlyPhe),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003226162.1,NM_007294.4(BRCA1):c.4728A>G (p.Glu1576=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003226172.1,NM_007294.4(BRCA1):c.5278-35_5317del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003261480.1,NM_007294.4(BRCA1):c.129_134+2del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003481870.1,NM_007294.4(BRCA1):c.453T>A (p.Ser151Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003634665.2,NM_007294.4(BRCA1):c.2659G>A (p.Ala887Thr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003634678.2,NM_007294.4(BRCA1):c.1971A>C (p.Gln657His),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003634695.2,NM_007294.4(BRCA1):c.1314G>C (p.Glu438Asp),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003634701.2,NM_007294.4(BRCA1):c.853C>T (p.His285Tyr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003634709.2,NM_007294.4(BRCA1):c.423A>T (p.Glu141Asp),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003639648.2,NM_007294.4(BRCA1):c.671-14_671-13insC,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003655667.2,NM_007294.4(BRCA1):c.4607del (p.Glu1536fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003773525.1,NM_007294.4(BRCA1):c.671-1_679dup,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV003895750.1,NM_007294.4(BRCA1):c.693_705delinsAAATC (p.Asp232fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004215106.1,NM_007294.4(BRCA1):c.1367_1396dup (p.Tyr465_Arg466insLeuGluAspLysIlePheGlyLysThrTyr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004422130.1,NM_007294.4(BRCA1):c.548-3T>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004623852.1,NM_007294.4(BRCA1):c.1990A>G (p.Arg664Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004625529.1,NM_007294.4(BRCA1):c.474C>T (p.Asn158=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004757047.1,NM_007294.4(BRCA1):c.4483A>G (p.Arg1495Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004796809.1,NC_000017.10:g.(41258551_41267742)_(41276114_?)del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004828096.2,NM_007294.4(BRCA1):c.1850C>G (p.Thr617Ser),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA1,VCV004848411.1,NM_007294.4(BRCA1):c.2145C>G (p.Thr715=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004856558.1,NM_007294.4(BRCA1):c.864C>A (p.Ser288Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004856583.1,NM_007294.4(BRCA1):c.2385A>T (p.Lys795Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004867737.1,NM_007294.4(BRCA1):c.1557G>T (p.Lys519Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV004867749.1,NM_007294.4(BRCA1):c.4121G>C (p.Ser1374Thr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV005019327.2,NM_007294.4(BRCA1):c.5296_5297insC (p.Ile1766fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV005033174.1,NM_007294.4(BRCA1):c.1493T>A (p.Leu498His),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV005033185.1,NM_007294.4(BRCA1):c.2011G>C (p.Gly671Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV005033194.1,NM_007294.4(BRCA1):c.836A>C (p.His279Pro),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV005033202.1,NM_007294.4(BRCA1):c.5459_5460del (p.Gly1820fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA1,VCV005033203.1,NM_007294.4(BRCA1):c.911T>C (p.Phe304Ser),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000009348.26,NM_000059.4(BRCA2):c.631+1G>A,6,3,3,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000037765.21,NM_000059.4(BRCA2):c.1850C>A (p.Ser617Ter),3,3,3,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000037804.29,NM_000059.4(BRCA2):c.2818C>T (p.Gln940Ter),5,4,4,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000037814.37,NM_000059.4(BRCA2):c.3009_3010del (p.His1003fs),6,3,3,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000037915.85,NM_000059.4(BRCA2):c.4638del (p.Phe1546fs),9,5,5,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000037939.40,NM_000059.4(BRCA2):c.5035del (p.Thr1679fs),7,4,4,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000037961.39,NM_000059.4(BRCA2):c.5351del (p.Asn1784fs),8,4,4,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000038012.23,NM_000059.4(BRCA2):c.5986G>T (p.Ala1996Ser),5,2,1,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000038088.13,NM_000059.4(BRCA2):c.7235C>T (p.Thr2412Ile),5,1,1,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000038195.25,NM_000059.4(BRCA2):c.8940dup (p.Glu2981fs),5,3,3,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000051084.6,NM_000059.4(BRCA2):c.1219del (p.Gln407fs),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000051135.57,NM_000059.4(BRCA2):c.1499del (p.Gly500fs),5,3,3,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000051269.61,NM_000059.4(BRCA2):c.231T>G (p.Thr77=),9,6,6,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000051320.24,NM_000059.4(BRCA2):c.263T>G (p.Leu88Arg),4,3,3,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000051427.2,NM_000059.4(BRCA2):c.3228_3229del (p.Val1077fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000051482.3,NM_000059.4(BRCA2):c.3531_3534del (p.Asp1177fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000051494.10,NM_000059.4(BRCA2):c.3622T>A (p.Leu1208Ile),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000051505.31,NM_000059.4(BRCA2):c.3682_3685del (p.Asn1228fs),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000051764.7,NM_000059.4(BRCA2):c.5086_5087insA (p.Gly1696fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000051891.75,NM_000059.4(BRCA2):c.5612G>A (p.Ser1871Asn),7,5,1,0,4,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000051913.29,NM_000059.4(BRCA2):c.5714A>G (p.His1905Arg),5,3,1,0,2,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000051972.4,NM_000059.4(BRCA2):c.5954_5955del (p.Ser1985fs),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052015.26,NM_000059.4(BRCA2):c.610del (p.Ser205fs),5,4,4,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052120.3,NM_000059.4(BRCA2):c.6527del (p.Asn2176fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000052134.37,NM_000059.4(BRCA2):c.6613G>A (p.Val2205Met),7,4,2,0,2,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000052141.2,NM_000059.4(BRCA2):c.6635_6636del (p.Cys2212fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000052255.11,NM_000059.4(BRCA2):c.7047del (p.Phe2349fs),2,2,2,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052313.7,NM_000059.4(BRCA2):c.7366C>G (p.Gln2456Glu),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000052344.16,NM_000059.4(BRCA2):c.7488GAA[1] (p.Lys2498del),3,2,2,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052354.4,NM_000059.4(BRCA2):c.755del (p.Asp252fs),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052379.11,NM_000059.4(BRCA2):c.7671del (p.Glu2558fs),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052398.21,NM_000059.4(BRCA2):c.7751G>A (p.Gly2584Asp),5,3,1,0,2,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000052403.7,NM_000059.4(BRCA2):c.775del (p.Arg259fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000052411.8,NM_000059.4(BRCA2):c.7805+3A>C,4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000052469.7,NM_000059.4(BRCA2):c.8002_8008dup (p.Ser2670Ter),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052480.15,NM_000059.4(BRCA2):c.8035G>T (p.Asp2679Tyr),3,2,2,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052565.12,NM_000059.4(BRCA2):c.8363G>C (p.Trp2788Ser),3,2,0,0,2,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000052582.37,NM_000059.4(BRCA2):c.8420C>T (p.Ser2807Leu),8,4,2,0,2,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000052654.19,NM_000059.4(BRCA2):c.8665G>T (p.Ala2889Ser),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000052694.55,NM_000059.4(BRCA2):c.8878C>T (p.Gln2960Ter),9,5,5,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052712.26,NM_000059.4(BRCA2):c.8954-3C>G,5,2,1,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000052731.31,NM_000059.4(BRCA2):c.9027del (p.His3010fs),5,4,4,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052740.9,NM_000059.4(BRCA2):c.906del (p.Ser303fs),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052754.23,NM_000059.4(BRCA2):c.9117+1G>A,5,3,3,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052766.37,NM_000059.4(BRCA2):c.9172A>G (p.Ser3058Gly),5,1,1,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052809.18,NM_000059.4(BRCA2):c.9301C>G (p.Leu3101Val),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052814.21,NM_000059.4(BRCA2):c.9317G>A (p.Trp3106Ter),7,3,3,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052827.3,NM_000059.4(BRCA2):c.9385C>G (p.Pro3129Ala),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000052866.4,NM_000059.4(BRCA2):c.9541_9554del (p.Met3181fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000052889.19,NM_000059.4(BRCA2):c.9676del (p.Tyr3226fs),5,2,2,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000091424.2,NC_000013.11:g.32326555T>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000091537.6,NM_000059.4(BRCA2):c.9896A>C (p.Gln3299Pro),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000091671.2,NP_000050.2(BRCA2):p.Asp3095Glu,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000091703.2,NP_000050.2(BRCA2):p.Tyr3308Ter,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000091738.33,NM_000059.4(BRCA2):c.8942A>G (p.Glu2981Gly),7,2,1,0,1,5,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000091802.14,NM_000059.4(BRCA2):c.3518T>C (p.Ile1173Thr),3,2,1,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000096844.21,NM_000059.4(BRCA2):c.6959T>A (p.Leu2320Ter),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000096887.22,NM_000059.4(BRCA2):c.9651G>A (p.Met3217Ile),4,2,0,0,2,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000126079.15,NM_000059.4(BRCA2):c.5768A>T (p.Asp1923Val),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000126141.2,NM_000059.4(BRCA2):c.7596_7609del (p.Pro2532_Ser2533insTer),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000126156.13,NM_000059.4(BRCA2):c.7764A>T (p.Ile2588=),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000126178.68,NM_000059.4(BRCA2):c.8487+19A>G,7,6,5,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000126195.24,NM_000059.4(BRCA2):c.8969G>A (p.Trp2990Ter),5,3,3,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000126217.87,NM_000059.4(BRCA2):c.9672dup (p.Tyr3225fs),9,4,4,0,0,5,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000140962.20,NM_000059.4(BRCA2):c.1070A>C (p.Glu357Ala),5,1,0,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000140991.15,NM_000059.4(BRCA2):c.837C>G (p.Cys279Trp),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000141125.24,NM_000059.4(BRCA2):c.1232T>C (p.Ile411Thr),5,1,0,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000141214.18,NM_000059.4(BRCA2):c.4886C>T (p.Thr1629Ile),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000141657.21,NM_000059.4(BRCA2):c.2522G>A (p.Arg841Lys),5,2,0,0,2,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000141901.28,NM_000059.4(BRCA2):c.2312T>G (p.Leu771Ter),4,4,4,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000142307.27,NM_000059.4(BRCA2):c.5683G>A (p.Glu1895Lys),7,3,3,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000142396.29,NM_000059.4(BRCA2):c.796T>C (p.Phe266Leu),5,3,2,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000142717.14,NM_000059.4(BRCA2):c.6703_6704del (p.Met2235fs),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000182182.20,NM_000059.4(BRCA2):c.902A>G (p.Asp301Gly),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000182204.12,NM_000059.4(BRCA2):c.3758C>T (p.Ala1253Val),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000182278.29,NM_000059.4(BRCA2):c.627C>T (p.Leu209=),6,4,4,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000182290.69,NM_000059.4(BRCA2):c.6513G>T (p.Val2171=),9,5,4,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000183981.21,NM_000059.4(BRCA2):c.8007A>T (p.Arg2669Ser),5,1,0,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000184029.30,NM_000059.4(BRCA2):c.90T>C (p.Asn30=),7,3,3,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000184086.15,NM_000059.4(BRCA2):c.7980T>C (p.Tyr2660=),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA2,VCV000184653.16,NM_000059.4(BRCA2):c.8653T>C (p.Leu2885=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000184859.21,NM_000059.4(BRCA2):c.5952A>G (p.Lys1984=),5,0,0,0,0,5,False,False,False,not_assessable
+BRCA2,VCV000185932.11,NM_000059.4(BRCA2):c.6497T>C (p.Val2166Ala),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000186184.7,NM_000059.4(BRCA2):c.1855del (p.Gln619fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000187375.19,NM_000059.4(BRCA2):c.5733T>C (p.Asp1911=),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000187616.22,NM_000059.4(BRCA2):c.8422C>G (p.Leu2808Val),5,1,0,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000209628.1,NM_000059.4(BRCA2):c.316+1515C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000209708.24,NM_000059.4(BRCA2):c.6937+847T>G,5,2,2,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000209710.1,NM_000059.4(BRCA2):c.6938-843C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000209759.1,NM_000059.4(BRCA2):c.7618-250G>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000209764.1,NM_000059.4(BRCA2):c.7805+1373A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000209825.1,NM_000059.4(BRCA2):c.8632+1568G>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000209961.3,NM_000059.4(BRCA2):c.9257-235G>A,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000216031.35,NM_000059.4(BRCA2):c.7872T>G (p.Tyr2624Ter),5,1,1,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000216238.10,NM_000059.4(BRCA2):c.10043A>G (p.Asn3348Ser),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000216257.18,NM_000059.4(BRCA2):c.747T>A (p.Ser249=),4,2,2,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000220644.10,NM_000059.4(BRCA2):c.8332-4C>G,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000231555.33,NM_000059.4(BRCA2):c.7420GAA[2] (p.Glu2476del),9,3,2,0,1,6,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000232089.24,NM_000059.4(BRCA2):c.2591A>T (p.Gln864Leu),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000232307.21,NM_000059.4(BRCA2):c.3070A>G (p.Ile1024Val),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000232321.23,NM_000059.4(BRCA2):c.6441C>T (p.His2147=),6,2,2,0,0,4,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000232907.30,NM_000059.4(BRCA2):c.2862G>A (p.Glu954=),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000233024.19,NM_000059.4(BRCA2):c.505A>C (p.Lys169Gln),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000233156.19,NM_000059.4(BRCA2):c.8102C>G (p.Ser2701Cys),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000233598.14,NM_000059.4(BRCA2):c.4383_4384del (p.Leu1462fs),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000233715.12,NM_000059.4(BRCA2):c.1663C>A (p.Pro555Thr),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA2,VCV000234204.16,NM_000059.4(BRCA2):c.2210C>G (p.Ala737Gly),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000234217.7,NM_000059.4(BRCA2):c.9195T>C (p.Phe3065=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000234801.15,NM_000059.4(BRCA2):c.4661G>C (p.Ser1554Thr),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000236284.3,NM_000059.4(BRCA2):c.7940_7941insC (p.Ser2648fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000236867.10,NM_000059.4(BRCA2):c.4305T>G (p.Asn1435Lys),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000236883.20,NM_000059.4(BRCA2):c.5798A>G (p.Asn1933Ser),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000236922.15,NM_000059.4(BRCA2):c.8754+19AT[3],2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000254509.19,NM_000059.4(BRCA2):c.2905C>T (p.Gln969Ter),4,3,3,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000264976.1,NM_000059.4(BRCA2):c.9649-158A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000266739.19,NM_000059.4(BRCA2):c.3217C>T (p.Gln1073Ter),3,2,2,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000266816.3,NM_000059.4(BRCA2):c.4476del (p.Glu1493fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000266949.18,NM_000059.4(BRCA2):c.6447del (p.Val2151fs),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000266959.5,NM_000059.4(BRCA2):c.6532_6533insT (p.His2178fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000266966.15,NM_000059.4(BRCA2):c.6585dup (p.Lys2196Ter),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000267005.5,NM_000059.4(BRCA2):c.7368_7371del (p.Phe2457fs),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000267027.5,NM_000059.4(BRCA2):c.7638_7647del (p.Ser2546_Lys2547insTer),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000267688.3,NM_000059.3(BRCA2):c.794-?_6937+?del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000267690.18,NM_000059.4(BRCA2):c.7977-1G>A,4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000373889.3,NM_000059.3:c.(9257_9501)ins(400),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000383552.21,NM_000059.4(BRCA2):c.3078G>A (p.Lys1026=),5,2,2,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000385328.5,NM_000059.4(BRCA2):c.6717A>G (p.Glu2239=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000409524.9,NM_000059.4(BRCA2):c.26C>G (p.Pro9Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000409560.11,NM_000059.4(BRCA2):c.9754T>C (p.Ser3252Pro),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000409572.18,NM_000059.4(BRCA2):c.731A>G (p.Asp244Gly),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000409599.30,NM_000059.4(BRCA2):c.6952C>G (p.Arg2318Gly),7,1,1,0,0,6,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000415643.10,NM_000059.4(BRCA2):c.6168T>C (p.Ser2056=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000415660.11,NM_000059.4(BRCA2):c.8607T>A (p.Ile2869=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000415680.14,NM_000059.4(BRCA2):c.2688T>C (p.Asn896=),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA2,VCV000415696.18,NM_000059.4(BRCA2):c.1491A>T (p.Ser497=),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000418089.5,NM_000059.4(BRCA2):c.8218T>G (p.Leu2740Val),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000419869.21,NM_000059.4(BRCA2):c.5970T>G (p.Asp1990Glu),6,1,0,0,1,5,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000420962.17,NM_000059.4(BRCA2):c.8954-13T>C,4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000421345.7,NM_000059.4(BRCA2):c.-26_-25delinsAG,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000421652.8,NM_000059.4(BRCA2):c.3154G>C (p.Ala1052Pro),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA2,VCV000422546.2,NM_000059.4(BRCA2):c.9325del (p.Asn3110fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000422716.7,NM_000059.4(BRCA2):c.6445A>C (p.Ile2149Leu),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000427433.8,NM_000059.4(BRCA2):c.1326A>G (p.Ser442=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000427481.30,NM_000059.4(BRCA2):c.2364C>T (p.Gly788=),6,3,3,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000431313.1,NM_000059.4(BRCA2):c.5219_5220insTA (p.Leu1740fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000433742.5,NM_000059.4(BRCA2):c.-39-36C>G,2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000433746.5,NM_000059.4(BRCA2):c.246del (p.Glu83fs),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA2,VCV000433785.26,NM_000059.4(BRCA2):c.4624G>A (p.Val1542Met),5,2,1,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000438967.26,NM_000059.4(BRCA2):c.298A>G (p.Lys100Glu),5,2,2,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000438972.58,NM_000059.4(BRCA2):c.3776G>A (p.Ser1259Asn),5,1,0,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000441295.13,NM_000059.4(BRCA2):c.6476A>C (p.Gln2159Pro),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000441351.7,NM_000059.4(BRCA2):c.7791A>C (p.Lys2597Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000441454.19,NM_000059.4(BRCA2):c.2666A>G (p.Asn889Ser),4,2,1,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000441477.7,NM_000059.4(BRCA2):c.6486A>C (p.Lys2162Asn),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA2,VCV000441509.13,NM_000059.4(BRCA2):c.9394A>C (p.Lys3132Gln),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000462221.23,NM_000059.4(BRCA2):c.10187G>A (p.Ser3396Asn),6,2,0,0,2,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000462291.10,NM_000059.4(BRCA2):c.3382A>T (p.Thr1128Ser),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000462333.9,NM_000059.4(BRCA2):c.4211C>A (p.Ser1404Ter),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000462350.22,NM_000059.4(BRCA2):c.4601T>C (p.Ile1534Thr),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000462353.15,NM_000059.4(BRCA2):c.4655G>A (p.Gly1552Asp),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000462396.12,NM_000059.4(BRCA2):c.601C>T (p.Pro201Ser),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000462410.20,NM_000059.4(BRCA2):c.6677A>G (p.Glu2226Gly),3,2,1,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000462452.12,NM_000059.4(BRCA2):c.7626G>T (p.Thr2542=),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000462476.9,NM_000059.4(BRCA2):c.8319T>C (p.Ser2773=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000462514.12,NM_000059.4(BRCA2):c.9117+16T>G,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000479287.5,NM_000059.4(BRCA2):c.10009A>G (p.Asn3337Asp),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000479297.7,NM_000059.4(BRCA2):c.3891T>A (p.Asn1297Lys),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA2,VCV000482979.8,NM_000059.4(BRCA2):c.6384A>G (p.Lys2128=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000483018.16,NM_000059.4(BRCA2):c.8774A>C (p.Gln2925Pro),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000483044.11,NM_000059.4(BRCA2):c.6165C>G (p.Phe2055Leu),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000483065.15,NM_000059.4(BRCA2):c.312C>T (p.Asp104=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000483085.6,NM_000059.4(BRCA2):c.8339C>A (p.Ala2780Asp),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000483101.17,NM_000059.4(BRCA2):c.6088A>G (p.Asn2030Asp),5,1,0,0,1,4,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000483102.16,NM_000059.4(BRCA2):c.7515A>G (p.Pro2505=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000483114.8,NM_000059.4(BRCA2):c.5787T>G (p.Ile1929Met),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA2,VCV000483120.22,NM_000059.4(BRCA2):c.5533A>G (p.Arg1845Gly),4,2,1,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000483125.15,NM_000059.4(BRCA2):c.4280T>A (p.Phe1427Tyr),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000483138.12,NM_000059.4(BRCA2):c.6170G>A (p.Gly2057Glu),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000485443.22,NM_000059.4(BRCA2):c.88A>C (p.Asn30His),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000485448.15,NM_000059.4(BRCA2):c.316+3A>G,3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000489753.16,NM_000059.4(BRCA2):c.3032C>T (p.Thr1011Ile),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000491218.3,NM_000059.4(BRCA2):c.2454_2457del (p.Asn818fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000491297.20,NM_000059.4(BRCA2):c.5770A>T (p.Ile1924Phe),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000491385.22,NM_000059.4(BRCA2):c.9649-9T>G,6,1,1,0,0,5,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000495459.3,NM_000059.4(BRCA2):c.4218A>C (p.Lys1406Asn),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000495498.3,NM_000059.4(BRCA2):c.7403dup (p.Thr2469fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000495501.1,NM_000059.4(BRCA2):c.7601C>G (p.Ala2534Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000495508.2,NM_000059.4(BRCA2):c.8501C>G (p.Thr2834Arg),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000495518.15,NM_000059.4(BRCA2):c.9162C>T (p.Pro3054=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000495520.1,NM_000059.4(BRCA2):c.9465_9466insTGAT (p.Gln3156Ter),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000531247.18,NM_000059.4(BRCA2):c.2842G>A (p.Val948Ile),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000531413.14,NM_000059.4(BRCA2):c.8713T>C (p.Tyr2905His),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000531423.8,NM_000059.4(BRCA2):c.8191del (p.Gln2731fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000548337.1,NM_000059.4(BRCA2):c.5415dup (p.Glu1806Ter),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000559999.1,NM_000059.4(BRCA2):c.5879del (p.Cys1960fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000566061.14,NM_000059.4(BRCA2):c.1316_1317dup (p.Leu440fs),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000573454.16,NM_000059.4(BRCA2):c.5806A>G (p.Met1936Val),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000576954.12,NM_000059.4(BRCA2):c.3274T>C (p.Phe1092Leu),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000579575.12,NM_000059.4(BRCA2):c.5284T>C (p.Tyr1762His),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000581015.9,NM_000059.4(BRCA2):c.7138C>T (p.His2380Tyr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000617995.10,NM_000059.4(BRCA2):c.1885C>G (p.Leu629Val),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000628585.15,NM_000059.4(BRCA2):c.8487+8G>T,3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000630547.26,NM_000059.4(BRCA2):c.7426_7427delinsCC (p.Glu2476Pro),4,1,1,0,0,3,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000631081.13,NM_000059.4(BRCA2):c.2619A>C (p.Ile873=),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000631201.7,NM_000059.4(BRCA2):c.8465T>C (p.Ile2822Thr),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000631336.13,NM_000059.4(BRCA2):c.9671T>C (p.Ile3224Thr),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000632693.3,NM_000059.4(BRCA2):c.9061G>A (p.Glu3021Lys),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000632717.3,NM_000059.4(BRCA2):c.4019A>T (p.Asp1340Val),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000633102.1,NM_000059.4(BRCA2):c.1841_1842dup (p.Asn615fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000658098.10,NM_000059.4(BRCA2):c.1064T>C (p.Val355Ala),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000658370.9,NM_000059.4(BRCA2):c.2883del (p.Gln961fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000759393.33,NM_000059.4(BRCA2):c.10141A>C (p.Arg3381=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000799407.15,NM_000059.4(BRCA2):c.6744T>C (p.His2248=),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000812554.2,NC_000013.11:g.(?_32315480)_(32316527_?)del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000819444.12,NM_000059.4(BRCA2):c.1522A>G (p.Ile508Val),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000820873.6,NM_000059.4(BRCA2):c.21G>C (p.Glu7Asp),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000821468.15,NM_000059.4(BRCA2):c.2547A>G (p.Val849=),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA2,VCV000821596.7,NM_000059.4(BRCA2):c.2663A>G (p.Asn888Ser),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA2,VCV000823055.18,NM_000059.4(BRCA2):c.9159G>C (p.Glu3053Asp),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000823471.4,NM_000059.4(BRCA2):c.9779_9780del (p.Asp3260fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000826205.11,NM_000059.4(BRCA2):c.6145G>A (p.Val2049Met),4,1,0,0,1,3,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000836486.12,NM_000059.4(BRCA2):c.6685G>A (p.Glu2229Lys),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000839679.8,NM_000059.4(BRCA2):c.4435_4439del (p.Leu1478_Ser1479insTer),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000854811.13,NM_000059.4(BRCA2):c.3521G>T (p.Gly1174Val),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000864660.13,NM_000059.4(BRCA2):c.475+6A>G,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000871803.43,NM_000059.4(BRCA2):c.5678G>A (p.Cys1893Tyr),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000918190.5,NM_000059.4(BRCA2):c.1051A>T (p.Lys351Ter),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000919866.14,NM_000059.4(BRCA2):c.2853T>C (p.Leu951=),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000924549.13,NM_000059.4(BRCA2):c.6777T>C (p.Asn2259=),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV000925525.3,NM_000059.4(BRCA2):c.6225_6230del (p.Val2076_Lys2077del),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000928833.19,NM_000059.4(BRCA2):c.5279C>A (p.Ser1760Ter),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000929097.3,NM_000059.4(BRCA2):c.3450T>C (p.Thr1150=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV000948168.10,NM_000059.4(BRCA2):c.6842-6T>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000950041.13,NM_000059.4(BRCA2):c.5994A>C (p.Gln1998His),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV000951337.11,NM_000059.4(BRCA2):c.1366G>T (p.Glu456Ter),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV000954144.10,NM_000059.4(BRCA2):c.7655T>C (p.Ile2552Thr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000954626.8,NM_000059.4(BRCA2):c.4183del (p.Ala1395fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV000961159.14,NM_000059.4(BRCA2):c.656C>A (p.Thr219Asn),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA2,VCV000987784.1,NM_000059.4(BRCA2):c.7317del (p.His2440fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001014837.12,NM_000059.4(BRCA2):c.2935A>G (p.Ile979Val),3,1,0,0,1,2,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV001044708.11,NM_000059.4(BRCA2):c.3909C>T (p.Gly1303=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001045129.11,NM_000059.4(BRCA2):c.9707A>G (p.Lys3236Arg),4,0,0,0,0,4,False,False,False,not_assessable
+BRCA2,VCV001056945.11,NM_000059.4(BRCA2):c.9173G>A (p.Ser3058Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001059121.9,NM_000059.4(BRCA2):c.8179G>A (p.Ala2727Thr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001069551.9,NM_000059.4(BRCA2):c.9690_9696del (p.Leu3230fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001069813.9,NM_000059.4(BRCA2):c.2409T>A (p.Tyr803Ter),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001073487.4,NM_000059.4(BRCA2):c.9331_9335del (p.Glu3111fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001075822.7,NM_000059.4(BRCA2):c.9455del (p.Glu3152fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001094306.10,NM_000059.4(BRCA2):c.2784T>A (p.Val928=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001100287.15,NM_000059.4(BRCA2):c.5823A>G (p.Lys1941=),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV001138955.9,NM_000059.4(BRCA2):c.9117+16T>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001325635.4,NM_000059.4(BRCA2):c.6893A>G (p.Glu2298Gly),1,1,1,0,0,0,True,False,False,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV001325644.2,NM_000059.4(BRCA2):c.9351del (p.His3117fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001331772.2,NM_000059.4(BRCA2):c.6239dup (p.Leu2080fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001331773.5,NM_000059.4(BRCA2):c.1430A>C (p.His477Pro),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV001331935.2,NM_000059.4(BRCA2):c.9750A>G (p.Ser3250=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001332462.4,NM_000059.4(BRCA2):c.8832C>G (p.Ile2944Met),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001339261.3,NM_000059.4(BRCA2):c.2592del (p.Glu865fs),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV001339716.2,NM_000059.4(BRCA2):c.7933_7943delinsCTATTAGCA (p.Arg2645fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001348689.8,NM_000059.4(BRCA2):c.7903G>A (p.Glu2635Lys),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV001385207.12,NM_000059.4(BRCA2):c.4223A>G (p.Gln1408Arg),3,2,1,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV001410371.10,NM_000059.4(BRCA2):c.5026A>G (p.Ser1676Gly),3,1,1,0,0,2,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV001451343.7,NM_000059.4(BRCA2):c.4609G>T (p.Glu1537Ter),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001466376.9,NM_000059.4(BRCA2):c.1898A>T (p.Asn633Ile),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001466972.8,NM_000059.4(BRCA2):c.6938-1G>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001505378.6,NM_000059.4(BRCA2):c.6881A>G (p.Asp2294Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001592869.9,NM_000059.4(BRCA2):c.330C>T (p.Pro110=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001609030.8,NM_000059.4(BRCA2):c.425+20T>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001664001.8,NM_000059.4(BRCA2):c.8488-11C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001687124.2,NM_000059.4(BRCA2):c.4790del (p.Ser1597fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001687634.6,NM_000059.4(BRCA2):c.7531T>C (p.Tyr2511His),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV001696805.20,NM_000059.4(BRCA2):c.4948del (p.Ser1650fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001709685.2,NM_000059.4(BRCA2):c.7297C>T (p.Gln2433Ter),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001718001.8,NM_000059.4(BRCA2):c.7244A>C (p.His2415Pro),2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV001719100.6,NM_000059.4(BRCA2):c.9343A>G (p.Lys3115Glu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001721062.7,NM_000059.4(BRCA2):c.6492G>C (p.Gln2164His),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001732287.4,NM_000059.4(BRCA2):c.3523C>G (p.Gln1175Glu),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA2,VCV001733137.4,NM_000059.4(BRCA2):c.3604A>G (p.Lys1202Glu),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA2,VCV001742661.5,NM_000059.4(BRCA2):c.4720A>G (p.Lys1574Glu),1,1,0,0,1,0,True,True,False,discordant_in_at_least_one_condition
+BRCA2,VCV001744271.2,NM_000059.4(BRCA2):c.4940_4946del (p.Thr1647fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001752307.2,NM_000059.4(BRCA2):c.6223_6227del (p.His2074_Lys2075insTer),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001752800.3,NM_000059.4(BRCA2):c.631+5T>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001755649.7,NM_000059.4(BRCA2):c.682-3C>T,2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV001757240.2,NM_000059.4(BRCA2):c.7117_7121del (p.Ser2373fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001762630.2,NM_000059.4(BRCA2):c.8250G>T (p.Lys2750Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001766375.6,NM_000059.4(BRCA2):c.925T>C (p.Ser309Pro),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV001766574.2,NM_000059.4(BRCA2):c.9322G>T (p.Asp3108Tyr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001766830.2,NM_000059.4(BRCA2):c.93del (p.Trp31fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001767395.2,NM_000059.4(BRCA2):c.9561T>C (p.Asn3187=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001768831.3,NM_000059.4(BRCA2):c.9994T>G (p.Ser3332Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV001769180.9,NM_000059.4(BRCA2):c.1294G>C (p.Glu432Gln),2,1,0,0,1,1,True,True,True,discordant_in_at_least_one_condition
+BRCA2,VCV001789601.4,NM_000059.4(BRCA2):c.2322T>C (p.Thr774=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV001995015.4,NM_000059.4(BRCA2):c.2508T>C (p.Pro836=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002006892.6,NM_000059.4(BRCA2):c.5063A>G (p.Glu1688Gly),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV002024554.4,NM_000059.4(BRCA2):c.425+14A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002053109.4,NM_000059.4(BRCA2):c.7548del (p.Thr2517fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002054631.4,NM_000059.4(BRCA2):c.9289_9293dup (p.Asn3099fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002065215.4,NM_000059.4(BRCA2):c.8953+1_8953+2insGCCGGGCGCGGTGGCTCACGCCTGTAGTCCCAGCACATGGGGAGGCCGAGGCGGGTGGATCGGGTGGACACGAGANNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAGATTCAGG,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002091272.4,NM_000059.4(BRCA2):c.9026A>G (p.Tyr3009Cys),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002092408.4,NM_000059.4(BRCA2):c.113A>G (p.Glu38Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002102321.5,NM_000059.4(BRCA2):c.7578A>G (p.Ala2526=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV002134402.4,NM_000059.4(BRCA2):c.10090T>C (p.Ser3364Pro),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002443084.3,NM_000059.4(BRCA2):c.6187_6188delinsAA (p.Gly2063Lys),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV002565966.6,NM_000059.4(BRCA2):c.6591T>G (p.Thr2197=),3,0,0,0,0,3,False,False,False,not_assessable
+BRCA2,VCV002586258.2,NM_000059.4(BRCA2):c.7964_7965del (p.Gln2655fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002586301.2,NM_000059.4(BRCA2):c.8106A>G (p.Glu2702=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002586307.2,NM_000059.4(BRCA2):c.796T>G (p.Phe266Val),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002637307.1,NM_000059.4(BRCA2):c.505_506del (p.Lys169fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002674508.1,NM_000059.4(BRCA2):c.6103dup (p.Thr2035fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002680289.1,NM_000059.4:c.5007_5008insAlu,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002683769.1,NM_000059.4(BRCA2):c.5530T>G (p.Phe1844Val),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002692390.1,NM_000059.4(BRCA2):c.67+57_316+123delinsCAC,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002692675.4,NM_000059.4(BRCA2):c.516+5A>G,2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV002695736.4,NM_000059.4(BRCA2):c.8751T>A (p.Leu2917=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV002700797.4,NM_000059.4(BRCA2):c.2109C>A (p.Thr703=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV002710096.3,NM_000059.4(BRCA2):c.6352G>T (p.Val2118Leu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002711242.3,NM_000059.4(BRCA2):c.4371G>T (p.Leu1457Phe),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002711634.3,NM_000059.4(BRCA2):c.4417_4425del (p.Asn1473_Met1475del),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002713307.3,NM_000059.4(BRCA2):c.6113A>C (p.His2038Pro),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002734410.3,NM_000059.4(BRCA2):c.8235_8236insGGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGCGGATCACGAGGTCANNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAGAATGGCAGACTG (p.Leu2745_Thr2746insGlyArgAlaArgTrpLeuThrProValIleProAlaLeuTrpGluAlaGluAlaGlyGlySerArgGlyXaaXaaXaaXaaLysLysLysLysLysLysLysLysAsnGlyArgLeu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002749866.3,NM_000059.4(BRCA2):c.9359T>G (p.Ile3120Ser),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002755840.3,NM_000059.4(BRCA2):c.4484T>C (p.Val1495Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002770884.3,NM_000059.4(BRCA2):c.8609A>G (p.Gln2870Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002774872.5,NM_000059.4(BRCA2):c.476-1G>T,2,1,1,0,0,1,True,False,True,no_discordance_observed_in_assessable_conditions
+BRCA2,VCV002808219.3,NM_000059.4(BRCA2):c.4792C>T (p.Leu1598Phe),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002814032.3,NM_000059.4(BRCA2):c.1910-8del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002821818.3,NM_000059.4(BRCA2):c.7305A>G (p.Gln2435=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002830273.3,NM_000059.4(BRCA2):c.2523del (p.Arg841_Val842insTer),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002832859.3,NM_000059.4(BRCA2):c.1639T>G (p.Ser547Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002838675.3,NM_000059.4(BRCA2):c.6129A>T (p.Lys2043Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002847964.4,NM_000059.4(BRCA2):c.815A>T (p.Asn272Ile),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV002857509.3,NM_000059.4(BRCA2):c.2496G>C (p.Glu832Asp),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV002998611.4,NM_000059.4(BRCA2):c.5739T>C (p.Cys1913=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV003004081.3,NM_000059.4(BRCA2):c.68-6A>G,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003071911.2,NM_000059.4(BRCA2):c.1999C>G (p.Leu667Val),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV003076024.1,NM_000059.4(BRCA2):c.2556_2557insATCAGATT (p.Gln853fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003226173.1,NM_000059.4(BRCA2):c.3244A>G (p.Lys1082Glu),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003226331.2,NM_000059.4(BRCA2):c.3684delinsAA (p.Asn1228fs),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV003228404.1,NM_000059.4(BRCA2):c.7354A>T (p.Asn2452Tyr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003235765.1,NM_000059.4(BRCA2):c.5898dup (p.Lys1967Ter),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003261625.1,NM_000059.4(BRCA2):c.1595A>C (p.Glu532Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003337645.1,NM_000059.4(BRCA2):c.7261_7262del (p.Gln2421fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003379270.1,NM_000059.4(BRCA2):c.4673del (p.Ser1558fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003382068.3,NM_000059.4(BRCA2):c.6787delinsTT (p.Val2263fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003482104.1,NM_000059.4(BRCA2):c.7189A>G (p.Ile2397Val),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003482108.4,NM_000059.4(BRCA2):c.7889A>G (p.Lys2630Arg),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV003482128.1,NM_000059.4(BRCA2):c.9072dup (p.Ile3025fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003482145.1,NM_000059.4(BRCA2):c.1670T>C (p.Leu557Ser),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003617161.3,NM_000059.4(BRCA2):c.3478A>T (p.Arg1160Ter),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV003620940.2,NM_000059.4(BRCA2):c.8693T>C (p.Leu2898Ser),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003636418.2,NM_000059.4(BRCA2):c.1321A>C (p.Thr441Pro),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003636460.2,NM_000059.4(BRCA2):c.3534C>A (p.Ser1178Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003643183.3,NM_000059.4(BRCA2):c.8667A>C (p.Ala2889=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV003647315.2,NM_000059.4(BRCA2):c.1284_1285dup (p.Leu429fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003651789.2,NM_000059.4(BRCA2):c.693C>T (p.Ser231=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003655851.2,NM_000059.4(BRCA2):c.3750A>G (p.Glu1250=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003689874.2,NM_000059.4(BRCA2):c.1909+4C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003765268.2,NM_000059.4(BRCA2):c.2542A>T (p.Lys848Ter),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV003779422.1,NM_000059.4(BRCA2):c.5212A>G (p.Thr1738Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003825383.1,NM_000059.4(BRCA2):c.4670_4672del (p.Thr1557del),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003825452.1,NM_000059.4(BRCA2):c.9002C>T (p.Thr3001Ile),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003895932.1,NC_000013.10:g.(32893463_32899212)_(32974406_?)dup,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003898742.7,NM_000059.4(BRCA2):c.7976+1del,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV003992789.1,NM_000059.4(BRCA2):c.6755C>A (p.Ser2252Tyr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215259.2,NM_000059.4(BRCA2):c.7976+2C>T,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215298.1,NM_000059.4(BRCA2):c.7470A>T (p.Ile2490=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215365.2,NM_000059.4(BRCA2):c.7842T>C (p.Leu2614=),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV004215518.1,NM_000059.4(BRCA2):c.8334T>A (p.Ile2778=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215596.1,NM_000059.4(BRCA2):c.8658A>T (p.Pro2886=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215637.1,NM_000059.4(BRCA2):c.8790T>C (p.Asn2930=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215723.1,NM_000059.4(BRCA2):c.9266C>A (p.Pro3089His),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215837.1,NM_000059.4(BRCA2):c.9552G>C (p.Leu3184=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215840.1,NM_000059.4(BRCA2):c.9558A>C (p.Ala3186=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215867.1,NM_000059.4(BRCA2):c.7149T>C (p.Tyr2383=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004215894.1,NM_000059.4(BRCA2):c.6017_6019dup (p.Ser2006_Thr2007insSer),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004279520.1,NM_000059.4(BRCA2):c.5112_5119delinsG (p.Ile1705fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004537090.2,NM_000059.4(BRCA2):c.5703_5705del (p.Glu1901del),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV004626521.1,NM_000059.4(BRCA2):c.7036A>G (p.Asn2346Asp),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004628412.2,NM_000059.4(BRCA2):c.8459T>C (p.Val2820Ala),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV004628906.1,NM_000059.4(BRCA2):c.4160T>G (p.Leu1387Ter),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004687466.2,NM_000059.4(BRCA2):c.8487G>C (p.Gln2829His),2,0,0,0,0,2,False,False,False,not_assessable
+BRCA2,VCV004724429.1,NM_000059.4(BRCA2):c.6158_6159insG (p.Ala2054fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004729459.1,NM_000059.4(BRCA2):c.4894dup (p.Ser1632fs),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004756497.1,NM_000059.4(BRCA2):c.4626G>A (p.Val1542=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004765841.1,NM_000059.4(BRCA2):c.476-10T>C,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004802301.1,NM_000059.4(BRCA2):c.3976G>C (p.Ala1326Pro),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004802345.1,NM_000059.4(BRCA2):c.7706G>C (p.Gly2569Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004802363.1,NM_000059.4(BRCA2):c.9197A>G (p.Gln3066Arg),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004824524.1,NM_000059.4(BRCA2):c.2666A>C (p.Asn889Thr),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004842960.1,NM_000059.4(BRCA2):c.1909+5C>A,1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004852578.1,NM_000059.4(BRCA2):c.8021A>G (p.Lys2674Arg),5,0,0,0,0,5,False,False,False,not_assessable
+BRCA2,VCV004856443.1,NM_000059.4(BRCA2):c.7172A>G (p.Glu2391Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004856496.1,NM_000059.4(BRCA2):c.6623A>T (p.Asn2208Ile),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004856518.1,NM_000059.4(BRCA2):c.4894A>G (p.Ser1632Gly),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004867788.1,NM_000059.4(BRCA2):c.3884A>C (p.Gln1295Pro),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV004919676.1,NM_000059.4(BRCA2):c.6810A>T (p.Gly2270=),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV005033232.1,NM_000059.4(BRCA2):c.5275G>A (p.Asp1759Asn),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV005033261.1,NM_000059.4(BRCA2):c.4220A>C (p.Glu1407Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV005033276.1,NM_000059.4(BRCA2):c.5780A>C (p.Glu1927Ala),1,0,0,0,0,1,False,False,False,not_assessable
+BRCA2,VCV005033333.1,NM_000059.4(BRCA2):c.5335G>C (p.Val1779Leu),1,0,0,0,0,1,False,False,False,not_assessable
